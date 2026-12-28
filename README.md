@@ -125,3 +125,7 @@ Use this only for footage from your own car, or with the owner's permission. Thi
 ## Credits
 
 The file format was documented by [XGxF3/tesla-dashcam-decrypt](https://github.com/XGxF3/tesla-dashcam-decrypt/blob/main/WRITEUP.md).
+
+## License
+
+[MIT](LICENSE)
