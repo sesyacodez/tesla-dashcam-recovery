@@ -1,0 +1,7 @@
+# Reports list your own recordings
+*.csv
+
+# Recovered footage: the encrypted files contain your VIN
+*.mp4
+
+__pycache__/
